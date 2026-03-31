@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Y8b0vNtRm6/kVJ6bvdcB5AdpL0AyAbgoE8xEkWzr8po=",
+  "Source": "ShiftSync.API",
+  "BasePath": "_content/ShiftSync.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
